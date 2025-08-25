@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Page</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-dark text-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">MyContact</a>
+    </div>
+  </nav>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Contact Me</h2>
+      <p class="text-center mb-5">Isi form di bawah ini untuk menghubungi saya.</p>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form class="needs-validation custom-form" novalidate>
+            
+            <!-- Email -->
+            <div class="mb-3">
+              <label for="email" class="form-label">Alamat Email</label>
+              <input type="email" class="form-control" id="email" placeholder="nama@email.com" required>
+              <div class="invalid-feedback">Masukkan email yang valid.</div>
+            </div>
+
+            <!-- Nomor -->
+            <div class="mb-3">
+              <label for="phone" class="form-label">Nomor Telepon</label>
+              <input type="tel" class="form-control" id="phone" placeholder="+62 81234567890" pattern="^(\+62|0)\d{9,13}$" required>
+              <div class="invalid-feedback">Masukkan nomor telepon yang valid (misal: +6281234567890).</div>
+            </div>
+
+            <!-- Pesan -->
+            <div class="mb-3">
+              <label for="message" class="form-label">Pesan</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Tulis pesan Anda..." required></textarea>
+              <div class="invalid-feedback">Pesan tidak boleh kosong.</div>
+            </div>
+
+            <!-- Tombol -->
+            <div class="d-grid">
+              <button type="submit" class="btn btn-primary btn-lg">Kirim Pesan</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Validasi Bootstrap -->
+  <script>
+    (() => {
+      'use strict'
+      const forms = document.querySelectorAll('.needs-validation')
+      Array.from(forms).forEach(form => {
+        form.addEventListener('submit', event => {
+          if (!form.checkValidity()) {
+            event.preventDefault()
+            event.stopPropagation()
+          }
+          form.classList.add('was-validated')
+        }, false)
+      })
+    })()
+  </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive 3 Images Layout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6">
+
+  <div class="max-w-6xl mx-auto">
+    <h1 class="text-3xl font-bold text-gray-800 text-center mb-8">Gallery</h1>
+    
+    <div class="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+      <!-- Image 1 -->
+      <div class="overflow-hidden rounded-xl shadow-lg transform transition duration-300 hover:scale-105">
+        <img src="asset/project 1.jpg" alt="Image 1" class="w-full h-64 object-cover">
+      </div>
+      
+      <!-- Image 2 -->
+      <div class="overflow-hidden rounded-xl shadow-lg transform transition duration-300 hover:scale-105">
+        <img src="asset/project 2.jpg" alt="Image 2" class="w-full h-64 object-cover">
+      </div>
+      
+      <!-- Image 3 -->
+      <div class="overflow-hidden rounded-xl shadow-lg transform transition duration-300 hover:scale-105">
+        <img src="asset/project 3.jpg" alt="Image 3" class="w-full h-64 object-cover">
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

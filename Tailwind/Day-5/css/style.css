@@ -1,0 +1,6 @@
+/* Custom styles bisa ditambahkan jika perlu */
+
+/* Contoh smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
